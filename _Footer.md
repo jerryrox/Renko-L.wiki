@@ -1,3 +1,3 @@
-For any other questions, check out the FAQ or feel free to send me a mail.  
+Questions? Check out the FAQ or feel free to contact me.
 FAQ > https://github.com/jerryrox/Renko-L/wiki/FAQ  
-Email > jerryrox@live.co.kr
+Profile > https://github.com/jerryrox
